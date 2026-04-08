@@ -1,0 +1,105 @@
+:root {
+    --primary: #4CAF50;
+    --danger: #e74c3c;
+    --bg: #f5f7fa;
+}
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: var(--bg);
+}
+
+/* Layout */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Card */
+.form-box {
+    background: #fff;
+    padding: 2rem;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Tabs */
+.tabs {
+    display: flex;
+    margin-bottom: 20px;
+}
+
+.tabs button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    background: #ddd;
+}
+
+.tabs button.active {
+    background: var(--primary);
+    color: white;
+}
+
+/* Form */
+.form {
+    display: none;
+}
+
+.form.active {
+    display: block;
+}
+
+.form-group {
+    margin-bottom: 12px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.input-error {
+    border-color: var(--danger);
+}
+
+.error {
+    color: var(--danger);
+    font-size: 0.8rem;
+}
+
+/* Password */
+.password-box {
+    display: flex;
+    align-items: center;
+}
+
+.password-box span {
+    margin-left: -30px;
+    cursor: pointer;
+}
+
+/* Button */
+button.submit {
+    width: 100%;
+    padding: 10px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .form-box {
+        width: 90%;
+    }
+}
